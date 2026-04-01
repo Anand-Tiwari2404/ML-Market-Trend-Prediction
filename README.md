@@ -97,12 +97,7 @@ pip install -r requirements.txt
 ```
 streamlit run updated_app.py
 ```
-##  Contact
 
-For questions, feedback, or contributions, feel free to reach out:
-
-**Shashwat Thakur**  
-Email: [shashwatthakur16129@gmail.com](mailto:shashwatthakur16129@gmail.com)
 
 
 
