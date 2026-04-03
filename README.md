@@ -98,6 +98,8 @@ pip install -r requirements.txt
 streamlit run updated_app.py
 ```
 
+contact - anandgtiwari2005@gmail.com
+
 
 
 
